@@ -1,6 +1,7 @@
 const person = {
-    name: 'wendy',
-    age: 19
+    name: 'kathe',
+    age: 19,
+    mascota: 'anto'
 
 };
-console.log('Name: ${person.name}, Age: ${person.age}');
+console.log('Name: ${person.name}, Age: ${person.age}, Mascota: ${persona.mascota}');
